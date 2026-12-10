@@ -1,0 +1,219 @@
+/* CORES MODO CLARO */
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --texto-botao: #ffffff;
+}
+
+/* CORES MODO ESCURO */
+body.dark {
+  --bg: #121212;
+  --text: #f5f5f5;
+  --texto-botao: #ffffff;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.container {
+    display: flex;
+    gap: 20px; /* Espaço entre a esquerda e a direita */
+    margin-top: 20px;
+    min-height: calc(105vh - 80px);
+}
+
+/* 2. Estilo das duas caixas */
+.esquerda, .direita {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.esquerda {
+    width: 350px; /* Largura fixa para menu lateral, por exemplo */
+    margin-left: 20px;
+    border: 2px solid;
+    font-size: 16px;
+}
+
+.direita {
+    flex: 1; /* Ocupa todo o restante da tela na direita */
+    margin-right: 20px;
+    border: 2px solid;
+    font-size: 16px
+}
+
+.card-atendente {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 4px 12px;
+    border: 1px solid;
+    border-radius: 8px;
+}
+
+.card-atendente img {
+    height: 30px;
+    margin-right: 5px;
+}
+
+.container-chamados {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid;
+    border-radius: 8px;
+    min-height: calc(80vh - 65px);
+    max-height: calc(80vh - 65px); /* Define o limite máximo de altura */
+    overflow-y: auto;              /* Cria a barra de rolagem vertical quando necessário */
+}
+
+.container-chamados::-webkit-scrollbar {
+    width: 6px;
+}
+
+.container-chamados::-webkit-scrollbar-thumb {
+    background-color: #cccccc;
+    border-radius: 4px;
+}
+
+.chamado {
+    display: flex;
+    justify-content: space-between; /* Joga o nome para a esquerda e o botão para a direita */
+    align-items: center;            /* Centraliza na vertical */
+    padding: 12px 12px;
+    font-size: 16px;
+    border: 1px solid;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.chamado button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #1fa848;
+    color: var(--texto-botao);
+}
+
+.card-usuario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 12px;
+    border: 1px solid;
+    border-radius: 8px;
+    margin-bottom: 60px;
+}
+
+.card-usuario button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #b3241a;
+    color: var(--texto-botao)
+}
+
+
+.container-mensagens {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;       
+    padding: 16px;
+    border: 1px solid;
+    border-radius: 8px;
+    height: calc(72vh - 65px); /* Trocado para height para ativar rolagem interna */
+    overflow-y: auto;          /* Evita que muitas mensagens empurrem a barra para baixo */
+    margin-bottom: 8px;
+}
+
+.container-mensagens::-webkit-scrollbar {
+    width: 6px;
+}
+
+.container-mensagens::-webkit-scrollbar-thumb {
+    background-color: #cccccc;
+    border-radius: 4px;
+}
+
+.mensagem {
+    display: flex;
+    flex-direction: column; /* Empilha o texto em cima e o horário embaixo */
+    flex-shrink: 0;
+    max-width: 300px;
+    padding: 10px 14px 6px 14px; /* Padding inferior menor para o horário ficar perto da borda */
+    font-size: 16px;
+    border: 1px solid;
+    border-radius: 8px;
+    gap: 4px; /* Pequeno espaço entre o texto e o horário */
+}
+
+.hora {
+    font-size: 11px;        /* Tamanho bem pequeno */
+    color: #666666;         /* Cinza discreto para não competir com a mensagem */
+    align-self: flex-end;   /* Joga o horário para o canto inferior direito */
+    line-height: 1;         /* Evita espaço extra vertical */
+}
+
+/* Alinha à esquerda */
+.usuario {
+    align-self: flex-start;
+    background-color: #f1f0f0;
+}
+
+/* Alinha à direita */
+.atendente {
+    align-self: flex-end;
+    background-color: #dcf8c6;
+}
+
+
+/* Barra de digitação ajustada */
+.barra-digitacao {
+    display: flex;
+    align-items: center; /* Centraliza o texto e o botão na vertical */
+    gap: 10px;
+    padding: 6px 12px;   /* Padding reduzido para caber confortavelmente nos 50px */
+    border: 1px solid;
+    border-radius: 8px;
+    height: 50px;
+}
+
+.barra-digitacao input {
+    flex: 1;             /* Faz o campo ocupar todo o espaço disponível */
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+.barra-digitacao button {
+    padding: 6px 14px;
+    border: 1px solid;
+    border-radius: 6px;
+    background-color: #dcf8c6;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.barra-digitacao button:hover {
+    opacity: 0.85;
+}
+
+.barra-digitacao img {
+    height: 30px;
+    margin-right: 5px;
+}

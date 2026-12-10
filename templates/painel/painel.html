@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/painel/painel.css') }}">
+    <title>Painel</title>
+</head>
+<body>
+    <!-- <button id="theme-toggle" type="button">Alternar tema</button> -->
+
+    <div class="container">
+        <div class="esquerda">
+            <div class="card-atendente">
+                <h3>Lucas Pereira da Silva Mello</h3>
+                <a href="{{ url_for('auth.logout') }}">
+                    <img src="{{ url_for('static', filename='images/icons/logout_icon_2.png') }}" alt="Ir para outra página">
+                </a>
+            </div>
+
+            <h3>LISTA DE CONVERSAS ABERTAS</h3>
+
+            <div class="container-chamados">
+                <div class="chamado">
+                    Nome do Usuário
+                    <button>Assumir</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="direita">
+            <div class="card-usuario">
+                <h3>Nome do Usuário</h3>
+                <button>Finalizar Atendimento</button>
+            </div>
+            <div class="container-mensagens">
+                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+                                <div class="mensagem usuario">
+                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                    <span class="hora">09:38</span>
+                </div>
+
+                <div class="mensagem atendente">
+                    <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
+                    <span class="hora">09:39</span>
+                </div>
+            </div>
+            <div class="barra-digitacao">
+                <a href="{{ url_for('auth.logout') }}">
+                    <img src="{{ url_for('static', filename='images/icons/anexar_icon.png') }}" alt="Ir para outra página">
+                </a>
+                <input type="text" placeholder="Digite sua mensagem...">
+                <a href="{{ url_for('auth.logout') }}">
+                    <img src="{{ url_for('static', filename='images/icons/enviar_icon.png') }}" alt="Ir para outra página">
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>
+
+<script>
+    const button = document.getElementById('theme-toggle');
+
+    button.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    });
+</script>
