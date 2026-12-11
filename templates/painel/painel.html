@@ -12,13 +12,13 @@
     <div class="container">
         <div class="esquerda">
             <div class="card-atendente">
-                <h3>Lucas Pereira da Silva Mello</h3>
-                <a href="{{ url_for('auth.logout') }}">
+                <h3>{{ atendente }}</h3>
+                <a href="{{ url_for('autenticacao.logout') }}">
                     <img src="{{ url_for('static', filename='images/icons/logout_icon_2.png') }}" alt="Ir para outra página">
                 </a>
             </div>
 
-            <h3>LISTA DE CONVERSAS ABERTAS</h3>
+            <h3>LISTA DE CHAMADOS EM ABERTOS</h3>
 
             <div class="container-chamados">
                 <div class="chamado">
@@ -43,7 +43,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -52,7 +52,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -61,7 +61,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -70,7 +70,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -79,7 +79,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -88,7 +88,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -97,7 +97,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -106,7 +106,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -115,8 +115,8 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
-                    <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
+                 <div class="mensagem usuario">
+                    <span class="texto">Mensagem mensagem, mensagem grande, grande de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
 
@@ -124,7 +124,7 @@
                     <span class="texto">Olá! Aqui é a resposta do atendente, alinhada à direita.</span>
                     <span class="hora">09:39</span>
                 </div>
-                                <div class="mensagem usuario">
+                <div class="mensagem usuario">
                     <span class="texto">Mensagem de texto um pouco grande, enviado pelo usuario.</span>
                     <span class="hora">09:38</span>
                 </div>
@@ -135,12 +135,14 @@
                 </div>
             </div>
             <div class="barra-digitacao">
-                <a href="{{ url_for('auth.logout') }}">
+                <a href="{{ url_for('autenticacao.logout') }}">
                     <img src="{{ url_for('static', filename='images/icons/anexar_icon.png') }}" alt="Ir para outra página">
                 </a>
+
                 <input type="text" placeholder="Digite sua mensagem...">
-                <a href="{{ url_for('auth.logout') }}">
-                    <img src="{{ url_for('static', filename='images/icons/enviar_icon.png') }}" alt="Ir para outra página">
+
+                <a href="{{ url_for('painel.enviar_mensagem') }}">
+                    <img src="{{ url_for('static', filename='images/icons/enviar_icon.png') }}" alt="Enviar mensagem">
                 </a>
             </div>
         </div>
