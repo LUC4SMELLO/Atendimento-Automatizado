@@ -15,15 +15,23 @@
 
     <div class="container-login">
         <div class="section-title">Acesso ao Sistema</div>
+        
+        <div class="mensagens" role="alert">
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% for category, message in messages %}
+                    <div class="alert {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endwith %}
+        </div>
 
         <div class="form">
-            <form action="#" method="POST">
-                <div class="input-group">
+            <form action="/autenticacao/login" method="POST">
+                <div class="form-group">
                     <label for="usuario">Usuário</label>
                     <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário..." required>
                 </div>
 
-                <div class="input-group">
+                <div class="form-group">
                     <label for="senha">Senha</label>
                     <input type="password" id="senha" name="senha" placeholder="Digite sua senha..." required>
                 </div>
@@ -35,4 +43,18 @@
     </div>
 
 </body>
+
+<script>
+document.querySelectorAll(".mensagens .alert").forEach((alerta) => {
+    const tempo = alerta.classList.contains("erro") ? 3000 : 1000;
+    
+    setTimeout(() => {
+        const remover = () => alerta.remove();
+        alerta.classList.add("saindo");
+        alerta.addEventListener("transitionend", remover, { once: true });
+        setTimeout(remover, 500);
+    }, tempo);
+});
+</script>
+
 </html>
