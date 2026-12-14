@@ -1,6 +1,5 @@
 from flask import Flask, redirect, url_for
 
-
 from controllers.webhook_routes import whatsapp_bp
 
 from controllers.autenticacao_routes import autenticacao_bp
@@ -13,7 +12,7 @@ app.secret_key = "secret_key"
 
 @app.route("/")
 def index():
-  return redirect(url_for("autenticacao.login"))
+    return redirect(url_for("autenticacao.login"))
 
 
 app.register_blueprint(whatsapp_bp)
