@@ -54,8 +54,9 @@ body {
     align-items: center;
     gap: 30px;
     padding: 4px 12px;
-    border: 1px solid;
+    /* border: 1px solid; */
     border-radius: 8px;
+    background-color: #f1efef;
 }
 
 .card-atendente img {
@@ -68,11 +69,11 @@ body {
     flex-direction: column;
     gap: 12px;
     padding: 16px;
-    border: 1px solid;
     border-radius: 8px;
     min-height: calc(80vh - 65px);
     max-height: calc(80vh - 65px); /* Define o limite máximo de altura */
     overflow-y: auto;              /* Cria a barra de rolagem vertical quando necessário */
+    background-color: #f1efef
 }
 
 .container-chamados::-webkit-scrollbar {
@@ -90,9 +91,11 @@ body {
     align-items: center;            /* Centraliza na vertical */
     padding: 12px 12px;
     font-size: 16px;
-    border: 1px solid;
+    border: 0.5px solid;
     border-radius: 8px;
+    border-color: #cecece;
     flex-shrink: 0;
+    background-color: #ffffff;
 }
 
 .chamado button {
@@ -115,9 +118,9 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 4px 12px;
-    border: 1px solid;
     border-radius: 8px;
     margin-bottom: 60px;
+    background-color: #f1efef;
 }
 
 .card-usuario button {
@@ -141,11 +144,12 @@ body {
     flex-direction: column;
     gap: 12px;       
     padding: 16px;
-    border: 1px solid;
+    /* border: 1px solid; */
     border-radius: 8px;
     height: calc(72vh - 65px); /* Trocado para height para ativar rolagem interna */
     overflow-y: auto;          /* Evita que muitas mensagens empurrem a barra para baixo */
     margin-bottom: 8px;
+    background-color: #f1efef;
 }
 
 .container-mensagens::-webkit-scrollbar {
@@ -164,8 +168,9 @@ body {
     max-width: 300px;
     padding: 10px 14px 6px 14px; /* Padding inferior menor para o horário ficar perto da borda */
     font-size: 16px;
-    border: 1px solid;
+    border: 0.5px solid;
     border-radius: 8px;
+    border-color: #cecece;
     gap: 4px; /* Pequeno espaço entre o texto e o horário */
 }
 
@@ -179,7 +184,7 @@ body {
 /* Alinha à esquerda */
 .usuario {
     align-self: flex-start;
-    background-color: #f1f0f0;
+    background-color: #ffffff;
 }
 
 /* Alinha à direita */
@@ -198,6 +203,7 @@ body {
     border: 1px solid;
     border-radius: 8px;
     height: 50px;
+    border-color: #cecece;
 }
 
 .barra-digitacao input {
